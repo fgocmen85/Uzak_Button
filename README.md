@@ -4,7 +4,7 @@ EBF RSB-20 Uzak Buton cihazı için Android uygulaması.
 
 ## İndir
 
-**[EBF Uzak Buton uygulamasını indir (APK)](https://github.com/fgocmen85/Uzak_Button/releases/latest/download/EBF_Uzak_Buton.apk)**
+**[EBF Uzak Buton uygulamasını indir (APK)](https://github.com/fgocmen85/Uzak_Button/raw/main/EBF_Uzak_Buton.apk)**
 
 Güncel sürüm: **v1.0.1**
 
